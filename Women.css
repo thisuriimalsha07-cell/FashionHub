@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    bckground-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYafXW3y4qVGPkbZthINfkHOxdBeht86UD0W61OQZWX5GZEHyKS7Uw1sWK&s=10");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    color:rgb(243, 239, 239);
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+header{
+    background: rgba(0, 0, 0, 0.9);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    text-align: center;
+    border-bottom: 3px solid #ff4081;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:rgb(246, 242, 242);
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#841267;
+    border-bottom:2px solid #851459;
+    padding-bottom:5px;
+}
+
+h1{
+    text-align:center;
+    margin-top:120px;
+    font-size:60px;
+    letter-spacing:5px;
+}
+
+h2{
+    text-align:center;
+    margin-top:20px;
+    font-size:30px;
+    color:#faf9f5;
+}
+
+button{
+    display:block;
+    margin:40px auto;
+    padding:15px 40px;
+    border:none;
+    background:#FFD700;
+    color:black;
+    font-size:18px;
+    cursor:pointer;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:rgb(19, 0, 0);
+    transform:scale(1.05);
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    
+    background-image:url("https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1500&q=80");
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:#a16e6e;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(22, 1, 1, 0.2);
+    text-align:center;
+    padding:15px;
+}
+
+.card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.price{
+    color:rgb(43, 5, 5);
+    font-size:20px;
+    font-weight:bold;
+}
+
+.card button{
+    background:black;
+    color:rgb(242, 237, 237);
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:orange;
+}
+

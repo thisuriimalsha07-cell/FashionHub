@@ -1,0 +1,83 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body with changing background images */
+body {
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+    animation: bgChange 60s infinite; /* 4 images x 15s = 60s */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* 15s walata image maru wenawa - CLOTHING STORE Live Links */
+@keyframes bgChange {
+    0%   { background-image: url('https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=1920'); } /* Clothing Store */
+    25%  { background-image: url('https://images.pexels.com/photos/1884581/pexels-photo-1884581.jpeg?auto=compress&cs=tinysrgb&w=1920'); } /* Dresses Rack */
+    50%  { background-image: url('https://images.pexels.com/photos/1055691/pexels-photo-1055691.jpeg?auto=compress&cs=tinysrgb&w=1920'); } /* Fashion Boutique */
+    75%  { background-image: url('https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?auto=compress&cs=tinysrgb&w=1920'); } /* Clothes Hanging */
+    100% { background-image: url('https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=1920'); }
+}
+
+/* Dark overlay ekak danna text readable wenna */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45); /* thawa tikak dark kala */
+    z-index: -1;
+}
+
+/* Header & Nav */
+ /* glass effect ekak add kala */
+header {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    text-align: center;
+    border-bottom: 3px solid #ff4081;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4081; /* pink hover color */
+    border-bottom: 2px solid #ff4081;
+    padding-bottom: 5px;
+}
+
+/* Titles */
+h1{
+    text-align:center;
+    margin-top:120px;
+    font-size:60px;
+    letter-spacing:5px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 20px;
+    text-shadow: 1px 1px 5px black;
+}
